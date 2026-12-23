@@ -1,5 +1,7 @@
 # EXPIM · Управленческая аналитика
 
+[![Проверка тестов на Windows](https://github.com/delilar/EXPIM/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/delilar/EXPIM/actions/workflows/tests.yml) · [Скачать ZIP](https://github.com/delilar/EXPIM/archive/refs/heads/main.zip)
+
 Локальный прототип для продавца на Ozon и Wildberries. Показывает прибыль, расходы и капитал в остатках. Каждую продажу можно разобрать до закупочных партий. При изменении истории себестоимость пересчитывается по FIFO.
 
 **Быстрый запуск на Windows** · Установите Python 3.11–3.13 с pip, распакуйте архив целиком и дважды нажмите [start.cmd](start.cmd). При первой установке потребуется интернет. Дождитесь открытия браузера или перейдите на [127.0.0.1:8501](http://127.0.0.1:8501). Если порт занят, используйте адрес из окна запуска. Для остановки нажмите Ctrl+C.
